@@ -120,5 +120,4 @@ Blueprint files are stored in the mod’s `schematics` folder. You can open the 
 **Need help or want to report an issue?**  
 Please include your Minecraft version, mod version, Fabric/loader version, a short description of what happened, and screenshots or logs if available.
 
-Contact: `https://github.com/hidonbushamn/AutoRTSManoeuvre/tree/main`
 
